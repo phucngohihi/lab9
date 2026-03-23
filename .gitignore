@@ -1,0 +1,50 @@
+# Các thư mục tạm và cấu hình tự sinh của Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# Các file capture bộ nhớ và record quá nặng
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Các file do Visual Studio, Rider và hệ điều hành tự sinh ra
+.vs/
+.gradle/
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# File meta tự sinh của Unity cho các file bị ignore ở trên
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Báo cáo lỗi của Unity
+sysinfo.txt
+
+# Các file bản build thành phẩm
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# Bỏ qua các file rác của hệ điều hành macOS/Windows
+.DS_Store
+Thumbs.db
